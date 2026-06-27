@@ -28,6 +28,22 @@ local serverProcess = require(script.process.server)
 local values = require(script.replicated.values)
 local types = require(script.types)
 
+export type CallNetValue =
+	| <T>(format: T) -> T
+	| boolean
+	| <T>(value: T) -> { [number]: T }
+	| <T>(value: T) -> T?
+	| Instance
+	| nil
+	| unknown
+	| number
+	| string
+	| Vector3
+	| Vector2
+	| buffer
+	| CFrame
+	| <K, V>(key: K, value: V) -> { [K]: V }
+
 values.start()
 
 if RunService:IsServer() then
