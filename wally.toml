@@ -6,6 +6,6 @@ registry = "https://github.com/UpliftGames/wally-index"
 license = "MIT"
 realm = "shared"
 
-[exclude] = ["dev"]
+exclude = ["dev"]
 
 [dependencies]
