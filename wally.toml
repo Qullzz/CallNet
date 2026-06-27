@@ -1,7 +1,11 @@
 [package]
 name = "qullzz/callnet"
+description = "Handle Server-Client communication and vice-versa."
 version = "0.0.1"
 registry = "https://github.com/UpliftGames/wally-index"
+license = "MIT"
 realm = "shared"
+
+[exclude] = ["dev"]
 
 [dependencies]
